@@ -1,0 +1,1 @@
+console.log("Whisk 200g flour, 15g sugar, 8g baking powder, 2g soda, 3g salt with 240ml buttermilk, 1 yolk and 40g brown butter just until lumpy, rest 10 minutes, fold in the stiff-whipped white, ladle onto a medium-low buttered pan, flip once when bubbles pop and stay open, and never press: trapped steam is the lift.");
